@@ -1,0 +1,81 @@
+============================================================
+Document Name-Answer
+Missing values: 0 of 510
+Sample values:
+    MARKETING AFFILIATE AGREEMENT
+    VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT
+    CONTENT DISTRIBUTION AND LICENSE AGREEMENT
+    WEBSITE CONTENT LICENSE AGREEMENT
+    CONTENT LICENSE AGREEMENT
+============================================================
+Parties-Answer
+Missing values: 1 of 510
+Sample values:
+    Birch First Global Investments Inc. ("Company"); Mount Kowledge Holdings Inc. ("Marketing Affiliate"
+    Rogers Cable Communications Inc. ("Rogers"); EuroMedia Holdings Corp. ("Licensor")
+    CONVERGTV, INC. (“ConvergTV”); Fulucai Productions Ltd. ("Producer")
+    PSiTech Corporation ("Licensor"); Empirical Ventures, Inc ("Licensee")
+    Beijing Sun Seven Stars Culture Development Limited ("Licensor"); YOU ON DEMAND HOLDINGS, INC ("Lice
+============================================================
+Agreement Date-Answer
+Missing values: 45 of 510
+Sample values:
+    5/8/14
+    7/11/06
+    11/15/12
+    2/10/14
+    12/21/15
+============================================================
+Effective Date-Answer
+Missing values: 151 of 510
+Sample values:
+    7/11/06
+    11/15/12
+    2/10/14
+    12/21/15
+    10/1/99
+============================================================
+Expiration Date-Answer
+Missing values: 181 of 510
+Sample values:
+    12/31/14
+    6/30/10
+    2/10/19
+    12/21/35
+    10/1/02
+============================================================
+Governing Law-Answer
+Missing values: 76 of 510
+Sample values:
+    Nevada
+    Ontario, Canada
+    Florida
+    Nevada
+    New York
+============================================================
+Anti-Assignment-Answer
+Missing values: 0 of 510
+Sample values:
+    Yes
+    Yes
+    No
+    Yes
+    Yes
+============================================================
+Cap On Liability-Answer
+Missing values: 0 of 510
+Sample values:
+    Yes
+    Yes
+    No
+    Yes
+    Yes
+============================================================
+Termination For Convenience-Answer
+Missing values: 0 of 510
+Sample values:
+    No
+    Yes
+    No
+    No
+    No

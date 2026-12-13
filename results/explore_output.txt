@@ -1,0 +1,100 @@
+Shape: (510, 83)
+
+Columns:
+0 Filename
+1 Document Name
+2 Document Name-Answer
+3 Parties
+4 Parties-Answer
+5 Agreement Date
+6 Agreement Date-Answer
+7 Effective Date
+8 Effective Date-Answer
+9 Expiration Date
+10 Expiration Date-Answer
+11 Renewal Term
+12 Renewal Term-Answer
+13 Notice Period To Terminate Renewal
+14 Notice Period To Terminate Renewal- Answer
+15 Governing Law
+16 Governing Law-Answer
+17 Most Favored Nation
+18 Most Favored Nation-Answer
+19 Competitive Restriction Exception
+20 Competitive Restriction Exception-Answer
+21 Non-Compete
+22 Non-Compete-Answer
+23 Exclusivity
+24 Exclusivity-Answer
+25 No-Solicit Of Customers
+26 No-Solicit Of Customers-Answer
+27 No-Solicit Of Employees
+28 No-Solicit Of Employees-Answer
+29 Non-Disparagement
+30 Non-Disparagement-Answer
+31 Termination For Convenience
+32 Termination For Convenience-Answer
+33 Rofr/Rofo/Rofn
+34 Rofr/Rofo/Rofn-Answer
+35 Change Of Control
+36 Change Of Control-Answer
+37 Anti-Assignment
+38 Anti-Assignment-Answer
+39 Revenue/Profit Sharing
+40 Revenue/Profit Sharing-Answer
+41 Price Restrictions
+42 Price Restrictions-Answer
+43 Minimum Commitment
+44 Minimum Commitment-Answer
+45 Volume Restriction
+46 Volume Restriction-Answer
+47 Ip Ownership Assignment
+48 Ip Ownership Assignment-Answer
+49 Joint Ip Ownership
+50 Joint Ip Ownership-Answer
+51 License Grant
+52 License Grant-Answer
+53 Non-Transferable License
+54 Non-Transferable License-Answer
+55 Affiliate License-Licensor
+56 Affiliate License-Licensor-Answer
+57 Affiliate License-Licensee
+58 Affiliate License-Licensee-Answer
+59 Unlimited/All-You-Can-Eat-License
+60 Unlimited/All-You-Can-Eat-License-Answer
+61 Irrevocable Or Perpetual License
+62 Irrevocable Or Perpetual License-Answer
+63 Source Code Escrow
+64 Source Code Escrow-Answer
+65 Post-Termination Services
+66 Post-Termination Services-Answer
+67 Audit Rights
+68 Audit Rights-Answer
+69 Uncapped Liability
+70 Uncapped Liability-Answer
+71 Cap On Liability
+72 Cap On Liability-Answer
+73 Liquidated Damages
+74 Liquidated Damages-Answer
+75 Warranty Duration
+76 Warranty Duration-Answer
+77 Insurance
+78 Insurance-Answer
+79 Covenant Not To Sue
+80 Covenant Not To Sue-Answer
+81 Third Party Beneficiary
+82 Third Party Beneficiary-Answer
+
+First contract:
+Filename                          CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605...
+Document Name                                     ['MARKETING AFFILIATE AGREEMENT']
+Document Name-Answer                                  MARKETING AFFILIATE AGREEMENT
+Parties                           ['BIRCH FIRST GLOBAL INVESTMENTS INC.', 'MA', ...
+Parties-Answer                    Birch First Global Investments Inc. ("Company"...
+                                                        ...                        
+Insurance-Answer                                                                 No
+Covenant Not To Sue                                                              []
+Covenant Not To Sue-Answer                                                       No
+Third Party Beneficiary                                                          []
+Third Party Beneficiary-Answer                                                   No
+Name: 0, Length: 83, dtype: str
